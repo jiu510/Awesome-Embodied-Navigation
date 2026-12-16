@@ -1,0 +1,4 @@
+episode,success,shortest_m,path_m
+direct,1,4,4
+detour,1,3,6
+timeout,0,5,12

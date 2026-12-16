@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 266" role="img" aria-labelledby="t d" font-family="Segoe UI, Arial, sans-serif">
+<title id="t">The same room with three different goals</title>
+<desc id="d">Illustrative paths for reaching any chair, a specific blue chair or a reference viewpoint. Orange marks eligible goals. Teal traces one route.</desc>
+<g transform="translate(0,0)">
+<rect x="1" y="1" width="350" height="264" rx="14" fill="#f1f5f7" stroke="#dfe7ed"/>
+<text x="20" y="33" fill="#123950" font-size="20" font-weight="bold">ObjectNav</text>
+<text x="20" y="56" fill="#41596a" font-size="15">Find any chair.</text>
+<g transform="translate(21 76)">
+<path d="M1 1H309V169H1Z" fill="white" stroke="#869da9" stroke-width="3"/>
+<path d="M145 2V77M145 123V169M230 83H308" fill="none" stroke="#869da9" stroke-width="5"/>
+<path d="M41 137 L70 82 L70 65" fill="none" stroke="#007f78" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="41" cy="137" r="7" fill="#123950"/><text x="20" y="159" font-size="13" fill="#123950">Start</text>
+<g transform="translate(70 39)"><circle r="23" fill="#ffeed5" stroke="#c26616" stroke-width="2" stroke-dasharray="5 3"/><rect x="-12" y="-11" width="24" height="22" rx="5" fill="#8799ae"/><path d="M-13 4V-12H13V4" fill="none" stroke="#26445b" stroke-width="4" stroke-linecap="round"/></g><g transform="translate(270 39)"><circle r="23" fill="#ffeed5" stroke="#c26616" stroke-width="2" stroke-dasharray="5 3"/><rect x="-12" y="-11" width="24" height="22" rx="5" fill="#286baf"/><path d="M-13 4V-12H13V4" fill="none" stroke="#26445b" stroke-width="4" stroke-linecap="round"/></g>
+<circle cx="70" cy="65" r="6" fill="white" stroke="#007f78" stroke-width="3"/>
+</g></g><g transform="translate(364,0)">
+<rect x="1" y="1" width="350" height="264" rx="14" fill="#f1f5f7" stroke="#dfe7ed"/>
+<text x="20" y="33" fill="#123950" font-size="20" font-weight="bold">Instance ImageNav</text>
+<text x="20" y="56" fill="#41596a" font-size="15">Find this particular blue chair.</text>
+<g transform="translate(21 76)">
+<path d="M1 1H309V169H1Z" fill="white" stroke="#869da9" stroke-width="3"/>
+<path d="M145 2V77M145 123V169M230 83H308" fill="none" stroke="#869da9" stroke-width="5"/>
+<path d="M41 137 L110 97 L188 97 L221 41 L242 41" fill="none" stroke="#007f78" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="41" cy="137" r="7" fill="#123950"/><text x="20" y="159" font-size="13" fill="#123950">Start</text>
+<g transform="translate(70 39)"><rect x="-12" y="-11" width="24" height="22" rx="5" fill="#8799ae"/><path d="M-13 4V-12H13V4" fill="none" stroke="#26445b" stroke-width="4" stroke-linecap="round"/></g><g transform="translate(270 39)"><circle r="23" fill="#ffeed5" stroke="#c26616" stroke-width="2" stroke-dasharray="5 3"/><rect x="-12" y="-11" width="24" height="22" rx="5" fill="#286baf"/><path d="M-13 4V-12H13V4" fill="none" stroke="#26445b" stroke-width="4" stroke-linecap="round"/></g>
+<circle cx="242" cy="41" r="6" fill="white" stroke="#007f78" stroke-width="3"/>
+</g></g><g transform="translate(728,0)">
+<rect x="1" y="1" width="350" height="264" rx="14" fill="#f1f5f7" stroke="#dfe7ed"/>
+<text x="20" y="33" fill="#123950" font-size="20" font-weight="bold">ImageNav</text>
+<text x="20" y="56" fill="#41596a" font-size="15">Reach the reference viewpoint.</text>
+<g transform="translate(21 76)">
+<path d="M1 1H309V169H1Z" fill="white" stroke="#869da9" stroke-width="3"/>
+<path d="M145 2V77M145 123V169M230 83H308" fill="none" stroke="#869da9" stroke-width="5"/>
+<path d="M41 137 L110 97 L183 97 L206 131" fill="none" stroke="#007f78" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="41" cy="137" r="7" fill="#123950"/><text x="20" y="159" font-size="13" fill="#123950">Start</text>
+<g transform="translate(70 39)"><rect x="-12" y="-11" width="24" height="22" rx="5" fill="#8799ae"/><path d="M-13 4V-12H13V4" fill="none" stroke="#26445b" stroke-width="4" stroke-linecap="round"/></g><g transform="translate(270 39)"><rect x="-12" y="-11" width="24" height="22" rx="5" fill="#286baf"/><path d="M-13 4V-12H13V4" fill="none" stroke="#26445b" stroke-width="4" stroke-linecap="round"/></g>
+<path d="M206 131 L239 103 L248 138 Z" fill="#faddb0" stroke="#bc621b" stroke-width="2"/><circle cx="206" cy="131" r="6" fill="#c26616"/>
+</g></g>
+</svg>
